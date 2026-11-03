@@ -59,7 +59,7 @@ Examples:
 
 ## Made by
 
-- Built for **Arctic0Dev**
+- Built for **Arctic-Dex**
 - Implemented with help from **Cline**
 
 ## Publishing

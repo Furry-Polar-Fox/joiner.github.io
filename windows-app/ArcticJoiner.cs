@@ -2684,7 +2684,7 @@ namespace ArcticJoiner
             string place = _main.LivePlaceId();
             string server = _main.LiveServerId();
             if (string.IsNullOrEmpty(place)) return null;
-            string url = "https://arctic0dev.github.io/invite/?placeId=" + place;
+            string url = "https://arctic-dex.github.io/invite/?placeId=" + place;
             if (!string.IsNullOrEmpty(server)) url += "&gameInstanceId=" + server;
             return url;
         }
@@ -3130,7 +3130,7 @@ namespace ArcticJoiner
         public const char Q = '"';
 
         public const string BaseUrl =
-            "https://raw.githubusercontent.com/Arctic0Dev/Arctic0Dev.github.io/main/windows-app/";
+            "https://raw.githubusercontent.com/Arctic-Dex/arctic-dex.github.io/main/windows-app/";
         public const string VersionUrl = BaseUrl + "version.txt";
         public const string SourceUrl = BaseUrl + "ArcticJoiner.cs";
         public const string IconUrl = BaseUrl + "icon.ico";
@@ -3187,7 +3187,7 @@ namespace ArcticJoiner
         {
             if (rawUrl.StartsWith(BaseUrl, StringComparison.OrdinalIgnoreCase))
             {
-                return "https://api.github.com/repos/Arctic0Dev/Arctic0Dev.github.io/contents/windows-app/" +
+                return "https://api.github.com/repos/Arctic-Dex/arctic-dex.github.io/contents/windows-app/" +
                        rawUrl.Substring(BaseUrl.Length);
             }
             return null;
